@@ -9,7 +9,7 @@ This is a modified version of **[BitChord](https://github.com/kushagrasinghx/Bit
 ## Install on an Android TV
 
 1. On the TV, install the free **Downloader** app (by AFTVnews) from the Play Store.
-2. Open Downloader and type the short link or code given in the latest release notes, or the direct link:
+2. Open Downloader and type the short link `is.gd/music_tv_apk` (or the direct link):
    `https://github.com/nation633/music-tv/releases/latest/download/Music-TV.apk`
 3. Choose **Install**. If asked, allow Downloader to install unknown apps.
 
